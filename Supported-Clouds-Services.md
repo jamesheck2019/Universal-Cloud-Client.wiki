@@ -1,0 +1,23 @@
+## Supported Clouds Services:
+* Koofr.net
+* HiDrive.com
+* Box.com
+* DriveOnWeb.de
+* PowerFolder.com
+* CloudMe.com
+* OpenDrive.com
+* OwnDrive.com
+* SmartFile.com
+* 4Shared.com
+* pCloud.com
+* MagentaCLOUD.de
+* StorageMadeEasy.com
+* MyDrive.ch
+* SwissDisk.com
+* Woelkli.com
+* Zaclys.com
+* oCloud.de
+* Files.fm
+* BlauCloud.de
+* PicturePush.com
+* TeraCloud.jp
