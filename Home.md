@@ -10,3 +10,7 @@ one client for all your clouds
 * tracking upload/download status
 * stream videos directly from your clouds account
 * view photos directly from cloud
+
+![https://i.postimg.cc/SNfs1PKX/ure-Wiz335.png](https://i.postimg.cc/SNfs1PKX/ure-Wiz335.png)
+
+![https://i.postimg.cc/dQBPbc8K/ure-Wiz337.png](https://i.postimg.cc/dQBPbc8K/ure-Wiz337.png)
