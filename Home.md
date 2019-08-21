@@ -16,4 +16,4 @@ one client for all your clouds
 
 ![https://i.postimg.cc/SNfs1PKX/ure-Wiz335.png](https://i.postimg.cc/SNfs1PKX/ure-Wiz335.png)
 
-![https://i.postimg.cc/dQBPbc8K/ure-Wiz337.png](https://i.postimg.cc/dQBPbc8K/ure-Wiz337.png)
+![https://i.postimg.cc/5NkzSv8p/OHMWob2-Nhg.png](https://i.postimg.cc/5NkzSv8p/OHMWob2-Nhg.png)
