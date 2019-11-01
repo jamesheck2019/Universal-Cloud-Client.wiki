@@ -8,7 +8,7 @@ one client for all your clouds
 * create new folder
 * upload multiple files by drag and drop
 * tracking upload/download status
-* stream videos directly from your clouds account
+* stream videos directly from your cloud account
 * view photos directly from cloud
 
 `Download:`
