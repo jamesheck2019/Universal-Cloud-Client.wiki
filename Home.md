@@ -1,13 +1,11 @@
-Welcome to the Universal-Cloud-Client wiki!
-one client for all your clouds
-* copy files folders
-* move files folders
-* rename files folders
-* delete files folders
-* upload download files folders
-* create new folder
+## Universal Cloud Client
+**one client for all of your favorite clouds (Multicloud Manager)**
+
+# Features
+* copy,move,rename,delete files/folders
+* upload/download files/folders
 * upload multiple files by drag and drop
-* tracking upload/download status
+* tracking upload/download progress status
 * stream videos directly from your cloud account
 * view photos directly from cloud
 
