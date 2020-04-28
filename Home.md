@@ -41,4 +41,6 @@
 
 ![https://i.postimg.cc/SNfs1PKX/ure-Wiz335.png](https://i.postimg.cc/SNfs1PKX/ure-Wiz335.png)
 
-![https://i.postimg.cc/PJKMCCHg/Universal-Cloud-Client-o26-Vvd-Af-KO.png](https://i.postimg.cc/PJKMCCHg/Universal-Cloud-Client-o26-Vvd-Af-KO.png)
+![main_screen](https://i.postimg.cc/PJKMCCHg/Universal-Cloud-Client-o26-Vvd-Af-KO.png)
+
+![play_video](https://i.postimg.cc/ZqvZ9cwj/ure-Wiz874.png)
