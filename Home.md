@@ -44,3 +44,5 @@
 ![main_screen](https://i.postimg.cc/PfpV8qnX/Univ6w.png)
 
 ![play_video](https://i.postimg.cc/ZqvZ9cwj/ure-Wiz874.png)
+
+![Sent_to](https://i.postimg.cc/rsSBhvxF/ure-Wiz875.png)
