@@ -1,5 +1,5 @@
 ## Universal Cloud Client
-**one client for all of your favorite clouds (Multicloud Manager)**
+**one client for all of your favorite clouds, multiple clouds multiple accounts (Multicloud Manager)**
 
 `Download:`
 [https://github.com/jamesheck2019/Universal-Cloud-Client/releases](https://github.com/jamesheck2019/Universal-Cloud-Client/releases)
