@@ -11,6 +11,8 @@
 * tracking upload/download progress status
 * stream videos directly from your cloud account
 * view photos directly from cloud
+* [Download Using Internet Download Manager (IDM)](https://github.com/jamesheck2019/Universal-Cloud-Client/wiki/Download-Using-Internet-Download-Manager-(IDM))
+
 
 ## Supported Clouds Services:
 > * 4Shared.com
